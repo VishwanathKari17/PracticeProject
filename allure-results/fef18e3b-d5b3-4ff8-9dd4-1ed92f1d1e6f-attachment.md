@@ -1,0 +1,176 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e3]:
+    - link "TestifyStack" [ref=e4] [cursor=pointer]:
+      - /url: https://testifystack.com/
+    - text: "| Email, SMS, OTP and Webhooks Testing Stack for QA & Dev"
+    - link "Software testing tools" [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - text: Software testing tools
+    - link "Quality assurance jobs" [ref=e9] [cursor=pointer]:
+      - img [ref=e11]
+      - text: Quality assurance jobs
+  - banner [ref=e14]:
+    - navigation "Main navigation" [ref=e15]:
+      - link "SUT" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=e17]'
+        - text: Practice
+      - generic [ref=e18]:
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - button "Demos" [ref=e21] [cursor=pointer]
+          - listitem [ref=e22]:
+            - link "Tools" [ref=e23] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=e24]:
+            - link "Tips" [ref=e25] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=e26]:
+            - link "Test Cases" [ref=e27] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=e28]:
+            - link "API Testing" [ref=e29] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=e30]:
+            - link "About" [ref=e31] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=e32] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=e33]:
+    - insertion [ref=e37]:
+      - iframe [ref=e39]:
+        - generic [active] [ref=f1e1]:
+          - generic [ref=f1e6]:
+            - link [ref=f1e7] [cursor=pointer]:
+              - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=9&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+              - img [ref=f1e8]
+            - generic [ref=f1e10]:
+              - generic [ref=f1e13]:
+                - link "Source Your BOM in Seconds" [ref=f1e16] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=0&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                - link "Get comprehensive pricing analysis, historical price trends & current market availability." [ref=f1e19] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=7&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                  - text: Get comprehensive pricing analysis, historical price trends & current market
+                  - text: availability.
+              - generic [ref=f1e22]:
+                - link:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                - link "Octopart.com" [ref=f1e24] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=1&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                - link "Open" [ref=f1e26] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                - link [ref=f1e27] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=CfnjGsrXsaKLwHIGLid4PmMfCmQn9peazf6eJtPmDFJfjx7KbRhABIJWUmaMBYNkCoAGf5amyA8gBCagDAcgDywSqBIUCT9DL0I3k5QJ8Nvk6vHJ5WsjhNnX7oPewvDFIwdourJUsoMtLuA38R519p4cELURFDUMqsPvshVBk7K-CSnY8qqD9f442O0COmsr-IOGPco3dpFYuMG37U1yalS64q4xUzuyAapwP7AAluMv3tDxrmd03cX4tTKr7IeFLILS9Lr-AQSi3tNo7X4JCZioMKVGENehImMRtWe0wbGuHa6pVq-UIT31Edf9MP9XUp0K_4OhrQ_l0HydGYlm07qsU20kN6H4muMiueE2MLdl3fKY4ns6rGaMePEuG_yCRkx1oRuBUjhAFh9aWdfoZkeUo8n1pt59SmOhpHEZ30ndAWqCdC_EHOD4bwATvjPiKkAWIBZ3M6rhToAYugAfRqfv7BKgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgHyqmxAqgH66WxAqgH6rGxAqgHmbWxAqgHvrexAqgH-MKxAqgH-8KxAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WMbq6bveoJADsQmrv34GFVs884AKAZgLAcgLAYAMAaIMA5ABAdoMEAoKENDx_sS_7uqQWxICAQOqDQJIS8gNAeoNEwiiq4W83qCQAxWBRcIFHZijMJPwDQKIDgnYEw2IFALQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo0OTcwMjEyMjIxuhcCOAGqGBcJAAAAAAAQEEESCjQ5NzAyMTIyMjEYAbIYCRICvlAYLiIBANAYAegYAcIZAggB&ae=1&ase=2&gclid=EAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE&num=1&cid=CAQSoAEAwksa0cmncshz58qdPCNEmGP7RvLy_ryV20RaL02qo42jlzCUPYLGBsupHFt-ZT1oihP_mcD_naNHvFxScHkyyIlVTdPmWb-wtCkKLf0eVaaTwmKN0Y9IZISuXkhX70PHRA8fPNeX_FRpxivstGdoFTgZ9Gase1DTeixrJA1KapRoybJmOazh8OSMCFsWD73mzouN7jvTyzRicHmke2ptGAE&sig=AOD64_3hH57mRiPn67zhGzHKs39lUuRs3w&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMIopHqu96gkAMVgUXCBR2YozCTEAEYASAAEgItNvD_BwE
+                  - generic [ref=f1e28]:
+                    - img [ref=f1e29]
+                    - img [ref=f1e31]
+          - img [ref=f1e39] [cursor=pointer]
+          - button [ref=f1e41] [cursor=pointer]:
+            - img [ref=f1e42]
+          - iframe
+    - alert [ref=e43]:
+      - text: You logged into a secure area!
+      - button "Close" [ref=e44] [cursor=pointer]
+    - paragraph [ref=e46]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=e47] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=e48]:
+      - insertion [ref=e50]:
+        - generic [ref=e52]:
+          - generic "These are topics related to the article that might interest you" [ref=e53]: Discover more
+          - link "Software testing certification" [ref=e54] [cursor=pointer]:
+            - img [ref=e56]
+            - text: Software testing certification
+          - link "Selenium testing course" [ref=e58] [cursor=pointer]:
+            - img [ref=e60]
+            - text: Selenium testing course
+          - link "Software testing certification cost" [ref=e62] [cursor=pointer]:
+            - img [ref=e64]
+            - text: Software testing certification cost
+          - link "tests" [ref=e66] [cursor=pointer]:
+            - img [ref=e68]
+            - text: tests
+          - link "Email testing platform subscription" [ref=e70] [cursor=pointer]:
+            - img [ref=e72]
+            - text: Email testing platform subscription
+          - link "Postman API testing guide" [ref=e74] [cursor=pointer]:
+            - img [ref=e76]
+            - text: Postman API testing guide
+          - link "WebdriverIO training cost" [ref=e78] [cursor=pointer]:
+            - img [ref=e80]
+            - text: WebdriverIO training cost
+          - link "API testing automation tools" [ref=e82] [cursor=pointer]:
+            - img [ref=e84]
+            - text: API testing automation tools
+          - link "Buy test case management system" [ref=e86] [cursor=pointer]:
+            - img [ref=e88]
+            - text: Buy test case management system
+          - link "Purchase web UI testing tools" [ref=e90] [cursor=pointer]:
+            - img [ref=e92]
+            - text: Purchase web UI testing tools
+      - generic [ref=e96]:
+        - navigation "breadcrumb mb-2" [ref=e97]:
+          - list [ref=e98]:
+            - listitem [ref=e99]:
+              - link "Home" [ref=e100] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e101]: / Secure Area
+        - heading "Secure Area page for Automation Testing Practice" [level=1] [ref=e102]
+        - heading "Hi, practice!" [level=3] [ref=e103]
+        - heading "Welcome to the Secure Area. When you are done click logout below." [level=4] [ref=e104]
+        - link "Logout" [ref=e105] [cursor=pointer]:
+          - /url: /logout
+        - link "Automation testing courses" [ref=e106] [cursor=pointer]:
+          - img [ref=e108]
+          - text: Automation testing courses
+        - link "Software testing tools" [ref=e110] [cursor=pointer]:
+          - img [ref=e112]
+          - text: Software testing tools
+      - insertion [ref=e115]:
+        - generic [ref=e117]:
+          - generic "These are topics related to the article that might interest you" [ref=e118]: Discover more
+          - link "OTP testing solutions pricing" [ref=e119] [cursor=pointer]:
+            - img [ref=e121]
+            - text: OTP testing solutions pricing
+          - link "API testing automation tools" [ref=e123] [cursor=pointer]:
+            - img [ref=e125]
+            - text: API testing automation tools
+          - link "Test Automation" [ref=e127] [cursor=pointer]:
+            - img [ref=e129]
+            - text: Test Automation
+          - link "Software testing courses" [ref=e131] [cursor=pointer]:
+            - img [ref=e133]
+            - text: Software testing courses
+          - link "Test case management" [ref=e135] [cursor=pointer]:
+            - img [ref=e137]
+            - text: Test case management
+          - link "API testing tools" [ref=e139] [cursor=pointer]:
+            - img [ref=e141]
+            - text: API testing tools
+          - link "Selenium IDE download" [ref=e143] [cursor=pointer]:
+            - img [ref=e145]
+            - text: Selenium IDE download
+          - link "Testing" [ref=e147] [cursor=pointer]:
+            - img [ref=e149]
+            - text: Testing
+          - link "QA testing tools" [ref=e151] [cursor=pointer]:
+            - img [ref=e153]
+            - text: QA testing tools
+          - link "Buy webhooks testing tools" [ref=e155] [cursor=pointer]:
+            - img [ref=e157]
+            - text: Buy webhooks testing tools
+  - contentinfo [ref=e159]:
+    - generic [ref=e164]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=e165]
+      - paragraph [ref=e166]:
+        - text: "Version: 3c2fc05d | Copyright"
+        - link "Expand Testing" [ref=e167] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2025"
+  - img [ref=e169] [cursor=pointer]
+```

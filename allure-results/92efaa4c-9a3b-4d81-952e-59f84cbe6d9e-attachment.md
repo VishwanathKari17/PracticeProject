@@ -1,0 +1,334 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e3]:
+    - link "TestifyStack" [ref=e4] [cursor=pointer]:
+      - /url: https://testifystack.com/
+    - text: "| Email, SMS, OTP and Webhooks Testing Stack for QA & Dev"
+    - link "Test case management" [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - text: Test case management
+    - link "Quality assurance certifications" [ref=e9] [cursor=pointer]:
+      - img [ref=e11]
+      - text: Quality assurance certifications
+  - banner [ref=e14]:
+    - navigation "Main navigation" [ref=e15]:
+      - link "SUT" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=e17]'
+        - text: Practice
+      - generic [ref=e18]:
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - button "Demos" [ref=e21] [cursor=pointer]
+          - listitem [ref=e22]:
+            - link "Tools" [ref=e23] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=e24]:
+            - link "Tips" [ref=e25] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=e26]:
+            - link "Test Cases" [ref=e27] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=e28]:
+            - link "API Testing" [ref=e29] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=e30]:
+            - link "About" [ref=e31] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=e32] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=e33]:
+    - insertion [ref=e37]:
+      - iframe [ref=e39]:
+        - generic [active] [ref=f1e1]:
+          - generic [ref=f1e6]:
+            - link [ref=f1e7] [cursor=pointer]:
+              - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=9&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+              - img [ref=f1e8]
+            - generic [ref=f1e10]:
+              - generic [ref=f1e13]:
+                - link "Source Your BOM in Seconds" [ref=f1e16] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=0&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                - link "Get comprehensive pricing analysis, historical price trends & current market availability." [ref=f1e19] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=7&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                  - text: Get comprehensive pricing analysis, historical price trends & current market
+                  - text: availability.
+              - generic [ref=f1e22]:
+                - link:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                - link "Octopart.com" [ref=f1e24] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=1&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                - link "Open" [ref=f1e26] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                - link [ref=f1e27] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?nis=4&sa=L&ai=C8idP-7XsaL3-Nt-9id4Pl7mTQf2l5rN_p4m0-YMUl-PHsptGEAEglZSZowFg2QKgAZ_lqbIDyAEJqAMByAPLBKoEhAJP0LrqPNQdUa5p9WwnIZFYboRdXOa_VkM7LzuEtN9biJyAD_zFJlo-hJRma7FUpW_gqDtoJtZNV9kmh3MMz4dqNinlsrRRrL0MMahCUaXH3Fnk-Cd1-T8KQSG4hgtgI8ZguMlRMdzyL3pCoGIyf_vNRpgzebORVii9wmranPMHCvzgP9tp155NnSmiMBudGiyzQOAlq5wabIOQ8E_FZsY-qcti_-3nNHUHOvmA1vcos-5X-PWRQVQybLdyYwKYoPOLMEU7Shi3X-Dfikva4GI5R7aCh6jPuPiQZNx5kq4GMlfrUvv6BpPuIQPMQJwKmNAdNXyeP-zvBuOl-Qsh_JnCwyRqEsAE74z4ipAFiAWdzOq4U6AGLoAH0an7-wSoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwDSCC8IgGEQARifATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOljRxuve3qCQA7EJq79-BhVbPPOACgGYCwHICwGADAGiDAOQAQHaDBAKChDA7uzox5nSsEASAgEDqg0CSEvIDQHqDRMInpqM396gkAMV317CBR2X3CQI8A0CiA4J2BMNiBQC0BUBmBYByhYCCgD4FgGAFwGyFw4YASoKNDk3MDIxMjIyMboXAjgBqhgXCQAAAAB-3CNBEgo0OTcwMjEyMjIxGAGyGAkSAr5QGC4iAQDQGAHoGAHCGQIIAQ&ae=1&ase=2&gclid=EAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE&num=1&cid=CAQSnwEAwksa0cd5feQ6XOZNH3rRneB1SSDLVF-1S9YpBSkKTq2MUPtmhAVtlgoNWcZw3fUYVRTlxTzPqYq3CFW8hBPfuJfvhQqDzyCO32pbfsCMaLaYk4m2GxFkifaUmvg2GtaslOAvVBlLLMUWYqsBMtIcHiMzna2x45OWJTSVnkTueXi1-S6UP10MWGp3sqxFHCcQbtYrA5703P_1pJSf-3sYAQ&sig=AOD64_0T69c21L_kJ4APWbJn9GwtUB_CPg&client=ca-pub-1056034821646296&rf=1&nb=8&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-hk_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399329821%26gclid%3DEAIaIQobChMI_efr3t6gkAMV317CBR2X3CQIEAEYASAAEgKOhPD_BwE
+                  - generic [ref=f1e28]:
+                    - img [ref=f1e29]
+                    - img [ref=f1e31]
+          - img [ref=f1e39] [cursor=pointer]
+          - button [ref=f1e41] [cursor=pointer]:
+            - img [ref=f1e42]
+          - iframe
+    - alert [ref=e43]:
+      - text: Your username is invalid!
+      - button "Close" [ref=e44] [cursor=pointer]
+    - paragraph [ref=e46]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=e47] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=e48]:
+      - insertion [ref=e50]:
+        - iframe [ref=e52]:
+          - iframe [ref=f2e1]:
+            - generic [active]:
+              - generic [ref=f3e1]:
+                - generic [ref=f3e2]:
+                  - generic:
+                    - img [ref=f3e6] [cursor=pointer]
+                    - button [ref=f3e8] [cursor=pointer]:
+                      - img [ref=f3e9]
+                - generic [ref=f3e17]:
+                  - link "Click Here" [ref=f3e18] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/dbm/clk?sa=L&ai=CD36E-7XsaM_dN52Cid4Pyouq8Qbi8efYggGA7tiL6BNkEAEglZSZowFg2QKgAYviiqAByAEJqAMByAObBKoEpwJP0PPWjso8DAlgdJaeM2L5ma8G9aGy3krXvJcJZH2uZG59Sd-lsyjxuZOx3_Ey7JOcQzoylaRB_NoRCU75IoWeX3xZDZi2ANVdNahlWFvHPffUpQJsJB32u2oyotyS_exE3SJFzWe20pmZVGnPrKpOwkMZlsdGJr9Wjq3fPHSsDsrfGojusGW4n-uD2k1-MwRbxnrLRoG0PGhmTnrvKhmRdGyUKELDqYBv-ukzERZ9veDZW6YCM1CLXHHj4sWr4ej1DOakLgOjWwqzWlKqA_xr7jZQerEfp7aTKI7vb5KeLlhh02vu-xvsCdUMqhcy-vm4h_6gZ8GlZmvvWe-5FbLb_Hajs-tAp3tI_9mNBU4MoyjdYgEbTiO6tR2DssqoMfjXZgtKmKVlwASI1uSa8QTgBAOIBd2YwqRPkAYBoAZNgAfdnfXfAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgH59exAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WKCm7N7eoJADgAoBmAsByAsBgAwBqg0CSEvqDRMIy9GC396gkAMVHUHCBR3KhSpu8A0BiA4JsBP1oeQe0BMA2BMN2BQB0BUByhYCCgD4FgGAFwGyFw4YAioKMjQwNjMzNTc0M6oYFwkAAAAAiKYVQRIKMjQwNjMzNTc0MxgBshgJEgLoWBhNIgEA0BkB&ae=1&num=1&cid=CAQSnwEAwksa0X283CXugyS9jkBRIGEOWl4LBkg5zhl2-fmVAe2elcO2IiTu0FptcS9fuvgzgtqYgCeCh5XaCy-lb45ucD2WmqjwIkC8HLnuEriP4skJu7jAPSoHrJymcPr9SFk69tNJZ6L2CUGvbbFpxbgE8lL1L-vOA61AFCQcCWIOJJCYKUSNFW_hnH8lRWQli2D6_kCjgovyFk8hZuGIeZkYAQ&sig=AOD64_2RnaPBtq3ZSEaiVhOJSD6pTmtTBA&client=ca-pub-1056034821646296&dbm_c=AKAmf-BRL2-2DLKpjcxZBGArR2Cba4W801vAuvfgj2wwoLHdcAtB9gZ28Ei6JKs-2ZeckNIxA0pqMB0QaWjxgZ3ijmhQ73zukclWo7woEINHq-pssHyVzO1VRsE5QgFiW3t14Jgskf9_D7IgxAraD_keTreDZrR_9fyV-4-9fboGuIe_dkOTT_qKC6qYHcEe4HMszMy8JMUJ4qzWhIbfUZW7WcjzLQ5xDfOXt8zWY9Gv6_951kysKi9K_y-vBuwIme7rUfKHeWGLwxngLRMRIjKXlFmJAYY-x2MlV68inutn8FP45Jy_Q68&cry=1&dbm_d=AKAmf-CWQZBXCZESHF7aHxphUJfD7WzBIEdeIx2ziPud5wI9NTUw1BWXmn_euwRT7Ly0SlV4OiTpBm2ENBjiDeUJNn84sooD-GRHJbM18PBgkY-SHAqQrncfuA8Lv1h9mX4TYlAnbFUEUvcB9xPV5ZmIO9gdNrO2lhrZOPh7uVmNNK_HyoikQnKJbFhQOOUTr_isiOR8XX82ZoChza83k3kKrcyNa_Z6CmVRKcfY3I2DoQZfaOh6lLxzj9B9vcSmVh8jL4kStZw8Jdil-nhuYZwW5EqjUKOxeoJ8Oc0EWOIhHnBwlxN0laET-n5pDx-26KbHX6-RQigffdpN2gCiOoARtSgY6AlqM6ZYcCay3HGt_-iOjk0zV-O0Gkdb5h-DzYtMwuLlDwAVb9OUuX89YmVicmMSc58Zo4anC4p6HOhSxgGN5zwuqzBVFKmyHCQt-BzpgnXJO7IwMjlViG3xZbqkBWLHCjttZ0cIFlwEQtnOwtHInYKHsX857ULWd9rtfRCnLNgi2p6-gma5BxVasErhrHPSHsStRccWqmz08ySRnarkXU2-V6hN1o-bvs7dAZaH2ZGNCEDvs161xLaOI6rtssco51JyxLxN12wu_zdj2yrFTPMkxWhomY9uCV1E2ww4iFuUPkPza8PfUHiXYmKAtJqrSeQmXq0Dv7AkAN_i-pTKSJFlhf7T2Mgkb5MmhMSfSf2SjoBula5EIXA8KiaFhpZsgenNgw&adurl=https://servedby.flashtalking.com/click/7/258669;9106215;5524416;210;0/?us_privacy=!!US_PRIVACY!&ft_partnerimpid=ABAjH0hqT8TeojrPRLtrr-LPuAAd;ABAjH0hqT8TeojrPRLtrr-LPuAAd&ft_impID=1AA75DC4-2045-D3C3-CA97-C76E78F35568&ft_section=DV360CampID:21282983005&g=649582B2759F45&random=638013.8429060781&ft_width=160&ft_height=600&url=https://www.adobe.com/hk_zh/creativecloud/buy/students.html?sdid=PQ7SPXQB&mv=display&mv2=display
+                    - img "Click Here" [ref=f3e19]
+                  - link [ref=f3e21] [cursor=pointer]:
+                    - /url: https://www.flashtalking.com/consumer-privacy
+                    - img [ref=f3e22]
+                  - link "Privacy Notification" [ref=f3e24] [cursor=pointer]:
+                    - /url: https://www.flashtalking.com/consumer-privacy
+                    - img [ref=f3e25]
+                  - link "Privacy Notification" [ref=f3e27] [cursor=pointer]:
+                    - /url: https://www.flashtalking.com/consumer-privacy
+                    - img [ref=f3e28]
+              - iframe
+              - iframe [ref=f3e29]:
+                
+              - iframe [ref=f3e30]:
+                
+              - iframe [ref=f3e31]:
+                
+              - iframe [ref=f3e32]:
+                
+              - iframe [ref=f3e33]:
+                
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - navigation "breadcrumb mb-2" [ref=e56]:
+            - list [ref=e57]:
+              - listitem [ref=e58]:
+                - link "Home" [ref=e59] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e60]: / Login Page
+          - heading "Test Login page for Automation Testing Practice" [level=1] [ref=e61]
+          - generic [ref=e63]:
+            - paragraph [ref=e64]:
+              - text: This Test Login page is designed for automation testing practice. Test various positive and negative login scenarios in a testing environment.
+              - link "Test case management" [ref=e65] [cursor=pointer]:
+                - img [ref=e67]
+                - text: Test case management
+              - link "Developer testing tools" [ref=e69] [cursor=pointer]:
+                - img [ref=e71]
+                - text: Developer testing tools
+            - paragraph [ref=e73]: You can use this login page for practicing with Selenium or other tools like Playwright, Cypress, etc.
+            - paragraph [ref=e74]:
+              - text: Register
+              - link "here" [ref=e75] [cursor=pointer]:
+                - /url: /register
+              - text: "or Log in to the secure area with these credentials:"
+            - list [ref=e76]:
+              - listitem [ref=e77]: "Username: practice"
+              - listitem [ref=e78]: "Password: SuperSecretPassword!"
+            - paragraph
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85]:
+                  - generic [ref=e86]: Username
+                  - textbox "Username" [ref=e87]
+                - generic [ref=e88]:
+                  - generic [ref=e89]: Password
+                  - textbox "Password" [ref=e90]
+              - button "Login" [ref=e91] [cursor=pointer]
+            - link "WebdriverIO training" [ref=e92] [cursor=pointer]:
+              - img [ref=e94]
+              - text: WebdriverIO training
+          - generic [ref=e96]:
+            - heading "How to test the login page?" [level=2] [ref=e97]
+            - generic [ref=e98]:
+              - paragraph [ref=e99]: If the credentials are correct, you should see a welcome message; otherwise, you will see an error message.
+              - paragraph [ref=e100]: The login feature is essential for secure websites and is commonly used. Automating the testing of various login scenarios, including different edge cases, is crucial to ensure reliability and security.
+              - heading "How Does Form-Based Authentication Work?" [level=3] [ref=e101]
+              - paragraph [ref=e102]: "Take a look at this diagram and review the different steps:"
+              - img "How Does Form-Based Authentication Work" [ref=e103]
+              - list [ref=e104]:
+                - listitem [ref=e105]: "Step 1: A client requests access to a protected resource"
+                - listitem [ref=e106]: "Step 2: If the client is unauthenticated, the server redirects the client to a login page"
+                - listitem [ref=e107]: "Step 3: The client submits the login form to the server"
+                - listitem [ref=e108]: "Step 4: If the login succeeds, the server redirects the client to the resource. If the login fails, the client is redirected to an error page"
+                - link "Test case management" [ref=e109] [cursor=pointer]:
+                  - img [ref=e111]
+                  - text: Test case management
+        - generic [ref=e114]:
+          - heading "Login Automation Test Cases" [level=2] [ref=e115]
+          - paragraph [ref=e116]: Below are the test cases for the login page. These test cases cover both positive and negative scenarios to ensure comprehensive testing of the login functionality.
+          - paragraph [ref=e117]:
+            - text: To perform these tests, please navigate to this
+            - link "page" [ref=e118] [cursor=pointer]:
+              - /url: /login
+          - heading "Login Automation Test Cases" [level=2] [ref=e119]
+          - 'heading "Test Case 1: Successful Login" [level=3] [ref=e120]'
+          - list [ref=e121]:
+            - listitem [ref=e122]: Launch the browser.
+            - listitem [ref=e123]:
+              - text: Navigate to the
+              - link "login" [ref=e124] [cursor=pointer]:
+                - /url: /login
+              - text: page URL.
+            - listitem [ref=e125]: Verify that the login page is displayed successfully.
+            - listitem [ref=e126]:
+              - text: Enter
+              - strong [ref=e127]: Username
+              - text: ":"
+              - code [ref=e128]: practice
+              - text: .
+            - listitem [ref=e129]:
+              - text: Enter
+              - strong [ref=e130]: Password
+              - text: ":"
+              - code [ref=e131]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=e132]:
+              - text: Click the
+              - strong [ref=e133]: Login
+              - text: button.
+            - listitem [ref=e134]:
+              - text: Verify that the user is redirected to the
+              - code [ref=e135]: /secure
+              - text: page.
+            - listitem [ref=e136]: Confirm the success message "You logged into a secure area!" is visible.
+            - listitem [ref=e137]:
+              - text: Verify that a
+              - strong [ref=e138]: Logout
+              - text: button is displayed.
+            - link "WebdriverIO training" [ref=e139] [cursor=pointer]:
+              - img [ref=e141]
+              - text: WebdriverIO training
+            - link "Test case management" [ref=e143] [cursor=pointer]:
+              - img [ref=e145]
+              - text: Test case management
+          - separator [ref=e147]
+          - 'heading "Test Case 2: Invalid Username" [level=3] [ref=e148]'
+          - list [ref=e149]:
+            - listitem [ref=e150]: Launch the browser.
+            - listitem [ref=e151]: Navigate to the login page URL.
+            - listitem [ref=e152]: Verify that the login page is displayed successfully.
+            - listitem [ref=e153]:
+              - text: Enter an incorrect
+              - strong [ref=e154]: Username
+              - text: (e.g.,
+              - code [ref=e155]: wrongUser
+              - text: ).
+            - listitem [ref=e156]:
+              - text: Enter
+              - strong [ref=e157]: Password
+              - text: ":"
+              - code [ref=e158]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=e159]:
+              - text: Click the
+              - strong [ref=e160]: Login
+              - text: button.
+            - listitem [ref=e161]: Verify that an error message "Invalid username." is displayed.
+            - listitem [ref=e162]: Ensure the user remains on the login page.
+            - link "Test case management" [ref=e163] [cursor=pointer]:
+              - img [ref=e165]
+              - text: Test case management
+          - separator [ref=e167]
+          - 'heading "Test Case 3: Invalid Password" [level=3] [ref=e168]'
+          - list [ref=e169]:
+            - listitem [ref=e170]: Launch the browser.
+            - listitem [ref=e171]: Navigate to the login page URL.
+            - listitem [ref=e172]: Verify that the login page is displayed successfully.
+            - listitem [ref=e173]:
+              - text: Enter
+              - strong [ref=e174]: Username
+              - text: ":"
+              - code [ref=e175]: practice
+              - text: .
+            - listitem [ref=e176]:
+              - text: Enter an incorrect
+              - strong [ref=e177]: Password
+              - text: (e.g.,
+              - code [ref=e178]: WrongPassword
+              - text: ).
+            - listitem [ref=e179]:
+              - text: Click the
+              - strong [ref=e180]: Login
+              - text: button.
+            - listitem [ref=e181]: Verify that an error message "Invalid password." is displayed.
+            - listitem [ref=e182]: Ensure the user remains on the login page.
+    - insertion [ref=e184]:
+      - iframe [ref=e186]:
+        - iframe [ref=f9e1]:
+          - generic [active]:
+            - generic [ref=f10e1]:
+              - generic [ref=f10e2]:
+                - generic:
+                  - img [ref=f10e6] [cursor=pointer]
+                  - button [ref=f10e8] [cursor=pointer]:
+                    - img [ref=f10e9]
+              - generic [ref=f10e17]:
+                - link "Click Here" [ref=f10e18] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/dbm/clk?sa=L&ai=CRSwj-7XsaPC4Od2Gid4PtfmU8Qbi8efYggGA7tiL6BNkEAEglZSZowFg2QKgAYviiqAByAEJqAMByAObBKoEpwJP0L0tuV1fsHAptof-Rzr7ZZ4qbN0qc9-pp2Ysp7VUSUNRjSQAU6GJIWHwY9ZhW0N1GWeDr4oaVk704iVsxUXJIa4lDTOOOLe5IpV08VmBRis4ohdk7L73QCU03fLG63NM5brVSyK_iNUAMLisDNsuD5Eba5g5TNKkNc9F7YdrDVKpbqIm3PrElFV74Nf_PhqI0Eqrj8099-xZTf_hbj_E0R2hdRLmhJtW99fqkwV9kSGlh2xmI-lUqDaDrfu3iTi6fNato81W4bxPQjBYgOWxVJ9tuJTKP5FnaO_xz3JBgGxhjkNzGcEf5kQaV1UzNTZPg_oR0fk116Cn5BbZiWqFPSQYc_hPQfTKRB8D_DX1UZ8nZb-OEBDsbZitsf5wCb93UpnZkKeHwASI1uSa8QTgBAOIBd2YwqRPkAYBoAZNgAfdnfXfAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgH59exAtgHANIILwiAYRABGJ8BMgiKgoCAgICACDoNgECAwICAgICogAKoA0i9_cE6WL6I7t7eoJADgAoBmAsByAsBgAwBqg0CSEvqDRMI5eOG396gkAMVXUPCBR21PCVu8A0BiA4JsBP1oeQe0BMA2BMN2BQB0BUByhYCCgD4FgGAFwGyFw4YAioKMjQwNjMzNTc0M6oYFwkAAAAALIgQQRIKMjQwNjMzNTc0MxgBshgJEgLoWBhNIgEA&ae=1&num=1&cid=CAQSnwEAwksa0YUbfiRFCw_3N_32PQPXXA4yrWIJSd2Lhk2Zct3p7RFULKzasCDB5c2LRlAvj4A8c5FYn0x9KK3CHq_Z1a3irVVaNQXzxYS0N1cTnAQpapezsOXe7L2Cmce3EhQnAXFLb_tgM2SLgGXh1cUBSEdaXDydgXZG5HhanDz70F_APCaVSf-3mQKC7kRpGaX4CrwBXuJcxvL7E2AXMZMYAQ&sig=AOD64_102Nd3wTT1IyZdQFVOonwvzfWk5w&client=ca-pub-1056034821646296&dbm_c=AKAmf-D4Gx8Ruc5dDHLrKHCjenH5pf3J3uQf3QBybJ7irDZtlX3PzFpHaS5C7fOjDkBg_JM7AlCApIxlFFRsKrASSAodAVWxCz25fQSLLKUx9WOx2YMFXQ_nRlIXmx3TEFZW-Vev6zMtjYnDxmg2k2qwP1aHIjQ3l8lIgTWiZ6tlgGX4rg9Xdt98_MOOxcJO74IRvdqEZJoYZQze9187XW0hSmM1JgRBfHiYS1sSSzUlA9g2-u5VHifkFMIdV7X2kvfqf6BN0lCUiHVJN5ISiJhcH-lkO_iDK_9BFHwO5wsRoAy9kVqjRsY&cry=1&dbm_d=AKAmf-Ax2T6xJwxf-q_J-hxzaqkL_6ohf_8pvdzoZCcMPEN2QeEq_9JlTdzBpzxn3YNA1dCMpcPJDEA6W83TpektTZ49o72REHkHLZ-HuM-VLqCh9dmc2XSuwKJGkrszfIsvCs-PmwmXFt--QOTTbi9H_zovGngNrOOtwcY47E-BFaUN1vYmJdXRJwPvP27DGYrz3aVyUZIsxNShUzQFXacqfDvX-mKyUqAcJ-Rdgo63WzNAmc_DOukVlJ7HWCzxR2nYJNmQ1BbhIZLcl06TxbwNQmVGvfN7tu6RtzxvB_EcFiPcTHnHIhe-SYtDDNQdaIAtl68Y58nf90adnUxDTdsMoDjcDWl9Vqgvk9RwXAVlPWs5qk3D_VAPeyvBryB6JFWUQwomoNKqv6aL3hFBTnFTMoJqEULx3OgL0fpGoAvxbG0opKfGWIF1Cnrz07H4SnhBpUQrqVsU0F9ajn4__XAhs5CY3M3wPDyn7mwFnROZpTlUzwUq_as-NpUOxfBe5bbhzIAEFBX0jZsY5JuK1TvY55xewaCJcXRFCstS1hnTAAKlvzwhJCEwDqA-9HwdXZkV6s2RrgA73VUqVQM6O25iBqBoX2oF-TKHP3rowJvDcd1j9lwaNHJjLi5GcJr9TZvlmexFUU8oA2Eev69qxDy5LxI8EGUSbKRHZgyiJu9DV8TtFgX3VKCwnOJyLLORkFxJ66buo5aLDqqmXO9bgIdnjllP3J5Knw&adurl=https://servedby.flashtalking.com/click/7/258669;9106215;5496819;210;0/?us_privacy=!!US_PRIVACY!&ft_partnerimpid=ABAjH0hvOGXjPrg5YeiJEtPTFCby;ABAjH0hvOGXjPrg5YeiJEtPTFCby&ft_impID=327CDA76-444E-A015-440A-2F1212E9DA5E&ft_section=DV360CampID:21282983005&g=649582B2759F45&random=61010.555510501756&ft_width=160&ft_height=600&url=https://www.adobe.com/hk_zh/creativecloud/buy/students.html?sdid=PQ7SPXQB&mv=display&mv2=display
+                  - img "Click Here" [ref=f10e19]
+                - link [ref=f10e21] [cursor=pointer]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img [ref=f10e22]
+                - link "Privacy Notification" [ref=f10e24] [cursor=pointer]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img [ref=f10e25]
+                - link "Privacy Notification" [ref=f10e27] [cursor=pointer]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img [ref=f10e28]
+            - iframe
+            - iframe [ref=f10e29]:
+              
+            - iframe [ref=f10e30]:
+              
+            - iframe [ref=f10e31]:
+              
+            - iframe [ref=f10e32]:
+              
+            - iframe [ref=f10e33]:
+              
+  - generic [ref=e187]:
+    - insertion [ref=e188]
+    - link "Test case management" [ref=e190] [cursor=pointer]:
+      - img [ref=e192]
+      - text: Test case management
+  - contentinfo [ref=e194]:
+    - generic [ref=e199]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=e200]
+      - paragraph [ref=e201]:
+        - text: "Version: 3c2fc05d | Copyright"
+        - link "Expand Testing" [ref=e202] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2025"
+  - img [ref=e204] [cursor=pointer]
+  - insertion [ref=e206]:
+    - iframe [ref=e209]:
+      - iframe [ref=f16e1]:
+        - generic [ref=f17e2]:
+          - iframe [ref=f17e4]:
+            - link [ref=f18e2] [cursor=pointer]:
+              - /url: https://www.pathtosuccess.global
+              - img [ref=f18e3]
+          - generic [ref=f17e5]:
+            - generic:
+              - img [ref=f17e9] [cursor=pointer]
+              - button [ref=f17e11] [cursor=pointer]:
+                - img [ref=f17e12]
+```

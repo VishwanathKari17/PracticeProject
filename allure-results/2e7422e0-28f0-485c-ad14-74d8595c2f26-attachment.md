@@ -1,0 +1,194 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e3]:
+    - link "TestifyStack" [ref=e4] [cursor=pointer]:
+      - /url: https://testifystack.com/
+    - text: "| Email, SMS, OTP and Webhooks Testing Stack for QA & Dev"
+  - banner [ref=e6]:
+    - navigation "Main navigation" [ref=e7]:
+      - link "SUT" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - 'img "Best Website for Practice Automation Testing: Free UI and REST API Examples and Apps. Using Cypress, Playwright, Selenium, WebdriverIO and Postman." [ref=e9]'
+        - text: Practice
+      - generic [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - button "Demos" [ref=e13] [cursor=pointer]
+          - listitem [ref=e14]:
+            - link "Tools" [ref=e15] [cursor=pointer]:
+              - /url: /#tools
+          - listitem [ref=e16]:
+            - link "Tips" [ref=e17] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=e18]:
+            - link "Test Cases" [ref=e19] [cursor=pointer]:
+              - /url: /test-cases
+          - listitem [ref=e20]:
+            - link "API Testing" [ref=e21] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+          - listitem [ref=e22]:
+            - link "About" [ref=e23] [cursor=pointer]:
+              - /url: /about
+        - list
+        - link "Free ISTQB Mock Exams" [ref=e24] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+  - main [ref=e25]:
+    - generic [ref=e28]:
+      - insertion
+    - alert [ref=e32]:
+      - text: Your username is invalid!
+      - button "Close" [ref=e33] [cursor=pointer]
+    - paragraph [ref=e35]:
+      - text: Do you enjoy this platform? ❤️
+      - link "Buy us a coffee" [ref=e36] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+    - generic [ref=e37]:
+      - generic:
+        - insertion
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - navigation "breadcrumb mb-2" [ref=e41]:
+            - list [ref=e42]:
+              - listitem [ref=e43]:
+                - link "Home" [ref=e44] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e45]: / Login Page
+          - heading "Test Login page for Automation Testing Practice" [level=1] [ref=e46]
+          - generic [ref=e48]:
+            - paragraph [ref=e49]: This Test Login page is designed for automation testing practice. Test various positive and negative login scenarios in a testing environment.
+            - paragraph [ref=e50]: You can use this login page for practicing with Selenium or other tools like Playwright, Cypress, etc.
+            - paragraph [ref=e51]:
+              - text: Register
+              - link "here" [ref=e52] [cursor=pointer]:
+                - /url: /register
+              - text: "or Log in to the secure area with these credentials:"
+            - list [ref=e53]:
+              - listitem [ref=e54]: "Username: practice"
+              - listitem [ref=e55]: "Password: SuperSecretPassword!"
+            - paragraph
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - generic [ref=e62]:
+                - generic [ref=e63]: Username
+                - textbox "Username" [ref=e64]
+              - generic [ref=e65]:
+                - generic [ref=e66]: Password
+                - textbox "Password" [ref=e67]
+            - button "Login" [ref=e68] [cursor=pointer]
+          - generic [ref=e69]:
+            - heading "How to test the login page?" [level=2] [ref=e70]
+            - generic [ref=e71]:
+              - paragraph [ref=e72]: If the credentials are correct, you should see a welcome message; otherwise, you will see an error message.
+              - paragraph [ref=e73]: The login feature is essential for secure websites and is commonly used. Automating the testing of various login scenarios, including different edge cases, is crucial to ensure reliability and security.
+              - heading "How Does Form-Based Authentication Work?" [level=3] [ref=e74]
+              - paragraph [ref=e75]: "Take a look at this diagram and review the different steps:"
+              - img "How Does Form-Based Authentication Work" [ref=e76]
+              - list [ref=e77]:
+                - listitem [ref=e78]: "Step 1: A client requests access to a protected resource"
+                - listitem [ref=e79]: "Step 2: If the client is unauthenticated, the server redirects the client to a login page"
+                - listitem [ref=e80]: "Step 3: The client submits the login form to the server"
+                - listitem [ref=e81]: "Step 4: If the login succeeds, the server redirects the client to the resource. If the login fails, the client is redirected to an error page"
+        - generic [ref=e83]:
+          - heading "Login Automation Test Cases" [level=2] [ref=e84]
+          - paragraph [ref=e85]: Below are the test cases for the login page. These test cases cover both positive and negative scenarios to ensure comprehensive testing of the login functionality.
+          - paragraph [ref=e86]:
+            - text: To perform these tests, please navigate to this
+            - link "page" [ref=e87] [cursor=pointer]:
+              - /url: /login
+          - heading "Login Automation Test Cases" [level=2] [ref=e88]
+          - 'heading "Test Case 1: Successful Login" [level=3] [ref=e89]'
+          - list [ref=e90]:
+            - listitem [ref=e91]: Launch the browser.
+            - listitem [ref=e92]:
+              - text: Navigate to the
+              - link "login" [ref=e93] [cursor=pointer]:
+                - /url: /login
+              - text: page URL.
+            - listitem [ref=e94]: Verify that the login page is displayed successfully.
+            - listitem [ref=e95]:
+              - text: Enter
+              - strong [ref=e96]: Username
+              - text: ":"
+              - code [ref=e97]: practice
+              - text: .
+            - listitem [ref=e98]:
+              - text: Enter
+              - strong [ref=e99]: Password
+              - text: ":"
+              - code [ref=e100]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=e101]:
+              - text: Click the
+              - strong [ref=e102]: Login
+              - text: button.
+            - listitem [ref=e103]:
+              - text: Verify that the user is redirected to the
+              - code [ref=e104]: /secure
+              - text: page.
+            - listitem [ref=e105]: Confirm the success message "You logged into a secure area!" is visible.
+            - listitem [ref=e106]:
+              - text: Verify that a
+              - strong [ref=e107]: Logout
+              - text: button is displayed.
+          - separator [ref=e108]
+          - 'heading "Test Case 2: Invalid Username" [level=3] [ref=e109]'
+          - list [ref=e110]:
+            - listitem [ref=e111]: Launch the browser.
+            - listitem [ref=e112]: Navigate to the login page URL.
+            - listitem [ref=e113]: Verify that the login page is displayed successfully.
+            - listitem [ref=e114]:
+              - text: Enter an incorrect
+              - strong [ref=e115]: Username
+              - text: (e.g.,
+              - code [ref=e116]: wrongUser
+              - text: ).
+            - listitem [ref=e117]:
+              - text: Enter
+              - strong [ref=e118]: Password
+              - text: ":"
+              - code [ref=e119]: SuperSecretPassword!
+              - text: .
+            - listitem [ref=e120]:
+              - text: Click the
+              - strong [ref=e121]: Login
+              - text: button.
+            - listitem [ref=e122]: Verify that an error message "Invalid username." is displayed.
+            - listitem [ref=e123]: Ensure the user remains on the login page.
+          - separator [ref=e124]
+          - 'heading "Test Case 3: Invalid Password" [level=3] [ref=e125]'
+          - list [ref=e126]:
+            - listitem [ref=e127]: Launch the browser.
+            - listitem [ref=e128]: Navigate to the login page URL.
+            - listitem [ref=e129]: Verify that the login page is displayed successfully.
+            - listitem [ref=e130]:
+              - text: Enter
+              - strong [ref=e131]: Username
+              - text: ":"
+              - code [ref=e132]: practice
+              - text: .
+            - listitem [ref=e133]:
+              - text: Enter an incorrect
+              - strong [ref=e134]: Password
+              - text: (e.g.,
+              - code [ref=e135]: WrongPassword
+              - text: ).
+            - listitem [ref=e136]:
+              - text: Click the
+              - strong [ref=e137]: Login
+              - text: button.
+            - listitem [ref=e138]: Verify that an error message "Invalid password." is displayed.
+            - listitem [ref=e139]: Ensure the user remains on the login page.
+    - generic:
+      - insertion
+  - contentinfo [ref=e140]:
+    - generic [ref=e145]:
+      - heading "Practice Test Automation WebSite for Web UI and Rest API" [level=4] [ref=e146]
+      - paragraph [ref=e147]:
+        - text: "Version: 95e64e32 | Copyright"
+        - link "Expand Testing" [ref=e148] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+        - text: "2025"
+  - img [ref=e150] [cursor=pointer]
+```
