@@ -5,7 +5,7 @@ export default defineConfig({
   testDir: './tests',
 
   // Number of retries for failed tests
-  retries: 1,
+  retries: 0,
 
   // Number of parallel workers (browser instances)
   workers: 3, // At a time, 3 browsers will open

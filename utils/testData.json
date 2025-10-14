@@ -1,0 +1,16 @@
+[
+  {
+    "TestCaseName": "Successful Login",
+    "TestCaseId": "TC01",
+    "username": "practice",
+    "password": "SuperSecretPassword!",
+    "expectedResult": ""
+  },
+  {
+    "TestCaseName": "Invalid Username",
+    "TestCaseId": "TC02",
+    "username": "wrongUserName",
+    "password": "WrongPass",
+    "expectedResult": ""
+  }
+]

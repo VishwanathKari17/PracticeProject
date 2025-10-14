@@ -1,2 +1,3 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","7221","Successful Login: practice [Successful Login]","","Fri Oct 10 17:57:36 IST 2025","passed","Fri Oct 10 17:57:43 IST 2025","","LoginPage.spec.ts","",""
+"","5523","Invalid Login Flow","","Tue Oct 14 16:12:21 IST 2025","passed","Tue Oct 14 16:12:26 IST 2025","","LoginPage.spec.ts","",""
+"","6367","Successful Login Flow","","Tue Oct 14 16:12:13 IST 2025","passed","Tue Oct 14 16:12:19 IST 2025","","LoginPage.spec.ts","",""
