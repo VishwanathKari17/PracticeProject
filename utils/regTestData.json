@@ -1,0 +1,34 @@
+ [
+    {
+      "TestCaseName": "Successful Registration",
+      "TestCaseId": "TCR01",
+      "username": "newUser01",
+      "password": "StrongPass123!",
+      "confirmPassword": "StrongPass123!",
+      "expectedResult": "Registration successful"
+    },
+    {
+      "TestCaseName": "Password Mismatch",
+      "TestCaseId": "TCR02",
+      "username": "newUser02",
+      "password": "StrongPass123!",
+      "confirmPassword": "WrongPass123!",
+      "expectedResult": "Passwords do not match"
+    },
+    {
+      "TestCaseName": "Empty Username",
+      "TestCaseId": "TCR03",
+      "username": "",
+      "password": "StrongPass123!",
+      "confirmPassword": "StrongPass123!",
+      "expectedResult": "Username is required"
+    },
+    {
+      "TestCaseName": "Weak Password",
+      "TestCaseId": "TCR04",
+      "username": "newUser03",
+      "password": "123",
+      "confirmPassword": "123",
+      "expectedResult": "Password is too weak"
+    }
+  ]

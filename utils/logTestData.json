@@ -1,0 +1,23 @@
+[
+  {
+    "TestCaseName": "successfulLoginFlow",
+    "TestCaseId": "TCL01",
+    "username": "practice",
+    "password": "SuperSecretPassword!",
+    "expectedResult": "Login successful"
+  },
+  {
+    "TestCaseName": "invalidUserNameFlow",
+    "TestCaseId": "TCL02",
+    "username": "wrongUserName",
+    "password": "SuperSecretPassword!",
+    "expectedResult": "Invalid username"
+  },
+  {
+    "TestCaseName": "invalidPasswordFlow",
+    "TestCaseId": "TCL03",
+    "username": "practice",
+    "password": "WrongPass",
+    "expectedResult": "Invalid password"
+  }
+]

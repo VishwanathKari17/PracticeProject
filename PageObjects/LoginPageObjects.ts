@@ -25,7 +25,6 @@ export class LoginPageObjects {
     await this.testLoginPageLnk.click(); 
   }
 
-  // helper to perform login action
   async login(username: string, password: string) {
     await this.userNameTxt.fill(username);
     await this.passwodTxt.fill(password);

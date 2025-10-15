@@ -1,10 +1,10 @@
 import { test, expect, Page } from '@playwright/test';
 import { PageObjectManager } from '../PageObjects/pageObjectManager';
 //convert json->String->jsonObj
-const dataset=JSON.parse(JSON.stringify(require("../utils/testData.json")));
+const dataset=JSON.parse(JSON.stringify(require("../utils/logTestData.json")));
 
 
-test("Successful Login Flow", async ({ page }) => {
+test("successfulLoginFlow", async ({ page }) => {
   const pageObjectManager = new PageObjectManager(page);
   const loginPage = pageObjectManager.getLoginPage();
   await loginPage.goTo();
@@ -15,12 +15,21 @@ test("Successful Login Flow", async ({ page }) => {
   await expect(loginPage.logOutBtn).toBeEnabled();
 })
 
-test.only("Invalid Login Flow", async ({ page }) => {
+test("invalidUserNameFlow", async ({ page }) => {
   const pageObjectManager = new PageObjectManager(page);
   const loginPage = pageObjectManager.getLoginPage();
   await loginPage.goTo();
   await loginPage.navigateLoginPage();
   await loginPage.login(dataset[1].username,dataset[1].password);
   await expect(page.locator('text=Your username is invalid!')).toBeVisible();
+})
+
+test("invalidPasswordFlow", async ({ page }) => {
+  const pageObjectManager = new PageObjectManager(page);
+  const loginPage = pageObjectManager.getLoginPage();
+  await loginPage.goTo();
+  await loginPage.navigateLoginPage();
+  await loginPage.login(dataset[2].username,dataset[2].password);
+  await expect(page.locator('text=Your password is invalid!')).toBeVisible();
 })
 

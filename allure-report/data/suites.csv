@@ -1,3 +1,5 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","5523","Invalid Login Flow","","Tue Oct 14 16:12:21 IST 2025","passed","Tue Oct 14 16:12:26 IST 2025","","LoginPage.spec.ts","",""
-"","6367","Successful Login Flow","","Tue Oct 14 16:12:13 IST 2025","passed","Tue Oct 14 16:12:19 IST 2025","","LoginPage.spec.ts","",""
+"","6901","invalidPasswordFlow","","Tue Oct 14 23:14:51 IST 2025","passed","Tue Oct 14 23:14:58 IST 2025","","LoginPage.spec.ts","",""
+"","7854","registerUserFlow","","Tue Oct 14 23:14:34 IST 2025","passed","Tue Oct 14 23:14:41 IST 2025","","RegisterPage.spec.ts","",""
+"","6471","invalidUserNameFlow","","Tue Oct 14 23:14:44 IST 2025","passed","Tue Oct 14 23:14:50 IST 2025","","LoginPage.spec.ts","",""
+"","9014","successfulLoginFlow","","Tue Oct 14 23:14:33 IST 2025","passed","Tue Oct 14 23:14:42 IST 2025","","LoginPage.spec.ts","",""
