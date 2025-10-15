@@ -7,11 +7,10 @@
     workingDirectory: tests/ # update accordingly
 
 - task: AzureCLI@2
-  displayName: Run Playwright Test  
-    env:
+  displayName: Run Playwright Test
+  env:
     PLAYWRIGHT_SERVICE_URL: $(PLAYWRIGHT_SERVICE_URL)
-    # PLAYWRIGHT_SERVICE_ACCESS_TOKEN: $(PLAYWRIGHT_SERVICE_ACCESS_TOKEN) # Not recommended, use Microsoft Entra ID authentication. 
-
+    # PLAYWRIGHT_SERVICE_ACCESS_TOKEN: $(PLAYWRIGHT_SERVICE_ACCESS_TOKEN) # Not recommended, use Microsoft Entra ID authentication.
   inputs:
     azureSubscription: 'PlayWrightTestingPractice' # Service connection used to authenticate this pipeline with Azure to use the service
     scriptType: 'pscore'
