@@ -33,3 +33,7 @@ test("invalidPasswordFlow", async ({ page }) => {
   await expect(page.locator('text=Your password is invalid!')).toBeVisible();
 })
 
+test("Checking git", async ({ page }) => {
+  const pageObjectManager = new PageObjectManager(page);
+})
+
