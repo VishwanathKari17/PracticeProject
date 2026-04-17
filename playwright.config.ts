@@ -19,7 +19,7 @@ export default defineConfig({
   // Shared settings for all tests
   use: {
     browserName: 'chromium',        // Browser to use
-    headless: false,                // Run in headed mode
+    headless: true,                 // Run in headless mode (required for CI)
     screenshot: 'on',               // Take screenshots for all tests
     trace: 'on',                    // Collect trace for all tests
     video: 'retain-on-failure'      // Record video only on failure
