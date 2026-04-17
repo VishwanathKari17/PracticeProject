@@ -39,3 +39,10 @@ test("Checking git", async ({ page }) => {
   await loginPage.goTo();
 })
 
+test("conflicts git", async ({ page }) => {
+  const pageObjectManager = new PageObjectManager(page);
+  const loginPage = pageObjectManager.getLoginPage();
+  await loginPage.goTo();
+})
+
+
