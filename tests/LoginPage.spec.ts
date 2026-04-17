@@ -35,5 +35,6 @@ test("invalidPasswordFlow", async ({ page }) => {
 
 test("Checking git", async ({ page }) => {
   const pageObjectManager = new PageObjectManager(page);
+  const loginPage = pageObjectManager.getLoginPage();
 })
 
