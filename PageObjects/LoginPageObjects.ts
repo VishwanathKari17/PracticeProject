@@ -31,4 +31,8 @@ export class LoginPageObjects {
     await this.loginBtn.click();
   }
 
+  async getPageTitle() {
+    return await this.page.title();
+  }
+
 }
