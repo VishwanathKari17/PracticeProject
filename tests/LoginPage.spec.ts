@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { PageObjectManager } from '../PageObjects/pageObjectManager';
+import { PageObjectManager } from '../PageObjects/PageObjectManager';
 //convert json->String->jsonObj
 const dataset=JSON.parse(JSON.stringify(require("../utils/logTestData.json")));
 
