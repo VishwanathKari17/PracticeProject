@@ -1,5 +1,5 @@
 import { test, expect, Page } from '@playwright/test';
-import { PageObjectManager } from '../PageObjects/pageObjectManager';
+import { PageObjectManager } from '../PageObjects/PageObjectManager';
 //convert json->String->jsonObj
 const dataset=JSON.parse(JSON.stringify(require("../utils/logTestData.json")));
 
@@ -31,5 +31,10 @@ test("invalidPasswordFlow", async ({ page }) => {
   await loginPage.navigateLoginPage();
   await loginPage.login(dataset[2].username,dataset[2].password);
   await expect(page.locator('text=Your password is invalid!')).toBeVisible();
+})
+
+test("Checking git", async ({ page }) => {
+  const pageObjectManager = new PageObjectManager(page);
+  const loginPage = pageObjectManager.getLoginPage();
 })
 

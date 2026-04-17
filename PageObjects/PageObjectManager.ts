@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test';
-import { LoginPageObjects } from '../PageObjects/LoginPageObjects';
-import { RegPageObjects } from './regPageObjects';
+import { LoginPageObjects } from './LoginPageObjects';
+import { RegPageObjects } from './RegPageObjects';
 
 
 export class PageObjectManager {
